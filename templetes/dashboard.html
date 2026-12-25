@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Eco Tracker</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="dashboard-layout">
+
+
+    <!-- =================================================
+         SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-top">
+
+            <a href="dashboard.html" class="logo sidebar-logo">
+
+                <span class="logo-icon">E</span>
+
+                <span>ECO TRACKER</span>
+
+            </a>
+
+
+            <button
+                class="sidebar-close"
+                id="sidebarClose"
+            >
+                ×
+            </button>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="dashboard-nav">
+
+                <div class="nav-section-title">
+                    OVERVIEW
+                </div>
+
+                <a href="dashboard.html"
+                   class="dashboard-nav-link active">
+
+                    <span class="nav-icon">⌂</span>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+
+                <div class="nav-section-title">
+                    TRACK
+                </div>
+
+
+                <a href="carbon.html"
+                   class="dashboard-nav-link">
+
+                    <span class="nav-icon">CO₂</span>
+
+                    <span>Carbon</span>
+
+                </a>
+
+
+                <a href="electricity.html"
+                   class="dashboard-nav-link">
+
+                    <span class="nav-icon">⚡</span>
+
+                    <span>Electricity</span>
+
+                </a>
+
+
+                <a href="water.html"
+                   class="dashboard-nav-link">
+
+                    <span class="nav-icon">W</span>
+
+                    <span>Water</span>
+
+                </a>
+
+
+                <a href="waste.html"
+                   class="dashboard-nav-link">
+
+                    <span class="nav-icon">♻</span>
+
+                    <span>Waste</span>
+
+                </a>
+
+
+                <div class="nav-section-title">
+                    ACCOUNT
+                </div>
+
+
+                <a href="history.html" class="dashboard-nav-link">
+
+                    <span class="nav-icon">↺</span>
+
+                    <span>History</span>
+
+                </a>
+
+
+                <a href="profile.html" class="dashboard-nav-link">
+
+                    <span class="nav-icon">◯</span>
+
+                    <span>Profile</span>
+
+                </a>
+
+                <a href="admin_dashboard.html" class="dashboard-nav-link" id="adminLink" hidden>
+                    <span class="nav-icon">⚙</span>
+                    <span>Admin</span>
+                </a>
+
+            </nav>
+
+        </div>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-tip">
+
+                <span class="tip-icon">✦</span>
+
+                <div>
+
+                    <strong>Eco Tip</strong>
+
+                    <p>
+                        Small daily changes can create
+                        a big environmental impact.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <a href="#" id="logoutButton"
+               class="sidebar-logout">
+
+                <span>↪</span>
+                Log out
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="dashboard-header">
+
+            <button
+                class="mobile-sidebar-button"
+                id="sidebarOpen"
+            >
+                ☰
+            </button>
+
+
+            <div class="dashboard-header-title">
+
+                <span>OVERVIEW</span>
+
+                <h1>Dashboard</h1>
+
+            </div>
+
+
+            <div class="dashboard-user">
+
+                <div class="user-info">
+
+                    <span class="user-greeting">
+                        Welcome back,
+                    </span>
+
+                    <strong id="userName">
+                        Eco User
+                    </strong>
+
+                </div>
+
+                <div class="user-avatar">
+                    EU
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             WELCOME BANNER
+        ================================================== -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <span class="banner-label">
+                    YOUR ENVIRONMENTAL JOURNEY
+                </span>
+
+                <h2>
+                    Let's make today
+                    <em>more sustainable.</em>
+                </h2>
+
+                <p>
+                    Keep tracking your everyday activities and
+                    understand your environmental impact.
+                </p>
+
+            </div>
+
+
+            <div class="banner-score">
+
+                <div class="score-circle">
+
+                    <strong>82</strong>
+
+                    <span>Eco Score</span>
+
+                </div>
+
+                <small>
+                    Good progress
+                </small>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             OVERVIEW CARDS
+        ================================================== -->
+
+        <section class="dashboard-cards">
+
+
+            <!-- CARBON -->
+
+            <a href="carbon.html"
+               class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="dashboard-card-icon carbon-card-icon">
+                        CO₂
+                    </div>
+
+                    <span class="card-arrow">
+                        →
+                    </span>
+
+                </div>
+
+                <span class="card-label">
+                    CARBON EMISSIONS
+                </span>
+
+                <strong class="card-value" id="totalCarbon">
+                    24.8
+                    <small>kg CO₂</small>
+                </strong>
+
+                <div class="card-progress">
+
+                    <span style="width: 58%;"></span>
+
+                </div>
+
+                <p>
+                    8% lower than last month
+                </p>
+
+            </a>
+
+
+
+            <!-- ELECTRICITY -->
+
+            <a href="electricity.html"
+               class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="dashboard-card-icon electricity-card-icon">
+                        ⚡
+                    </div>
+
+                    <span class="card-arrow">
+                        →
+                    </span>
+
+                </div>
+
+                <span class="card-label">
+                    ELECTRICITY
+                </span>
+
+                <strong class="card-value" id="totalElectricity">
+                    184
+                    <small>kWh</small>
+                </strong>
+
+                <div class="card-progress">
+
+                    <span style="width: 67%;"></span>
+
+                </div>
+
+                <p>
+                    5% lower than last month
+                </p>
+
+            </a>
+
+
+
+            <!-- WATER -->
+
+            <a href="water.html"
+               class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="dashboard-card-icon water-card-icon">
+                        W
+                    </div>
+
+                    <span class="card-arrow">
+                        →
+                    </span>
+
+                </div>
+
+                <span class="card-label">
+                    WATER CONSUMPTION
+                </span>
+
+                <strong class="card-value" id="totalWater">
+                    1,240
+                    <small>L</small>
+                </strong>
+
+                <div class="card-progress">
+
+                    <span style="width: 48%;"></span>
+
+                </div>
+
+                <p>
+                    12% lower than last month
+                </p>
+
+            </a>
+
+
+
+            <!-- WASTE -->
+
+            <a href="waste.html"
+               class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="dashboard-card-icon waste-card-icon">
+                        ♻
+                    </div>
+
+                    <span class="card-arrow">
+                        →
+                    </span>
+
+                </div>
+
+                <span class="card-label">
+                    WASTE GENERATED
+                </span>
+
+                <strong class="card-value" id="totalWaste">
+                    8.6
+                    <small>kg</small>
+                </strong>
+
+                <div class="card-progress">
+
+                    <span style="width: 35%;"></span>
+
+                </div>
+
+                <p id="totalRecycled">
+                    0.00 kg recycled
+                </p>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ANALYTICS
+        ================================================== -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- IMPACT CHART -->
+
+            <div class="dashboard-panel chart-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span>
+                            ENVIRONMENTAL IMPACT
+                        </span>
+
+                        <h3>
+                            Monthly Overview
+                        </h3>
+
+                    </div>
+
+
+                    <select class="period-select">
+
+                        <option>
+                            Last 6 months
+                        </option>
+
+                        <option>
+                            Last 3 months
+                        </option>
+
+                        <option>
+                            This year
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="large-chart">
+
+                    <div class="chart-y-axis">
+
+                        <span>100</span>
+                        <span>75</span>
+                        <span>50</span>
+                        <span>25</span>
+                        <span>0</span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <div class="chart-grid-lines">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+
+                        <div class="large-bars">
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 48%;"
+                                ></div>
+
+                                <small>Jan</small>
+
+                            </div>
+
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 62%;"
+                                ></div>
+
+                                <small>Feb</small>
+
+                            </div>
+
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 45%;"
+                                ></div>
+
+                                <small>Mar</small>
+
+                            </div>
+
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 70%;"
+                                ></div>
+
+                                <small>Apr</small>
+
+                            </div>
+
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 53%;"
+                                ></div>
+
+                                <small>May</small>
+
+                            </div>
+
+
+                            <div class="large-bar-column">
+
+                                <div
+                                    class="large-bar"
+                                    style="height: 40%;"
+                                ></div>
+
+                                <small>Jun</small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="chart-legend">
+
+                    <span>
+                        <i></i>
+                        Environmental Activity
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="dashboard-panel quick-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span>
+                            QUICK ACTION
+                        </span>
+
+                        <h3>
+                            Add a Record
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+
+                    <a href="carbon.html"
+                       class="quick-action">
+
+                        <div class="quick-icon">
+                            CO₂
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Carbon
+                            </strong>
+
+                            <small>
+                                Add emission record
+                            </small>
+
+                        </div>
+
+                        <span>→</span>
+
+                    </a>
+
+
+                    <a href="electricity.html"
+                       class="quick-action">
+
+                        <div class="quick-icon">
+                            ⚡
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Electricity
+                            </strong>
+
+                            <small>
+                                Add energy usage
+                            </small>
+
+                        </div>
+
+                        <span>→</span>
+
+                    </a>
+
+
+                    <a href="water.html"
+                       class="quick-action">
+
+                        <div class="quick-icon">
+                            W
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Water
+                            </strong>
+
+                            <small>
+                                Add water usage
+                            </small>
+
+                        </div>
+
+                        <span>→</span>
+
+                    </a>
+
+
+                    <a href="waste.html"
+                       class="quick-action">
+
+                        <div class="quick-icon">
+                            ♻
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Waste
+                            </strong>
+
+                            <small>
+                                Add waste record
+                            </small>
+
+                        </div>
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             RECENT ACTIVITY
+        ================================================== -->
+
+        <section class="dashboard-panel recent-panel">
+
+            <div class="panel-heading">
+
+                <div>
+
+                    <span>
+                        RECENT ACTIVITY
+                    </span>
+
+                    <h3>
+                        Latest Records
+                    </h3>
+
+                </div>
+
+                <a href="#"
+                   class="view-all">
+                    View all →
+                </a>
+
+            </div>
+
+
+            <div class="activity-table">
+
+
+                <div class="activity-row activity-header">
+
+                    <span>TYPE</span>
+                    <span>DETAIL</span>
+                    <span>VALUE</span>
+                    <span>DATE</span>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div class="activity-type">
+
+                        <span class="activity-icon">
+                            ⚡
+                        </span>
+
+                        <strong>
+                            Electricity
+                        </strong>
+
+                    </div>
+
+                    <span>
+                        Air Conditioner
+                    </span>
+
+                    <strong>
+                        4.8 kWh
+                    </strong>
+
+                    <span>
+                        Today
+                    </span>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div class="activity-type">
+
+                        <span class="activity-icon">
+                            W
+                        </span>
+
+                        <strong>
+                            Water
+                        </strong>
+
+                    </div>
+
+                    <span>
+                        Shower
+                    </span>
+
+                    <strong>
+                        80 L
+                    </strong>
+
+                    <span>
+                        Yesterday
+                    </span>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div class="activity-type">
+
+                        <span class="activity-icon">
+                            CO₂
+                        </span>
+
+                        <strong>
+                            Carbon
+                        </strong>
+
+                    </div>
+
+                    <span>
+                        Car
+                    </span>
+
+                    <strong>
+                        6.4 kg
+                    </strong>
+
+                    <span>
+                        2 days ago
+                    </span>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div class="activity-type">
+
+                        <span class="activity-icon">
+                            ♻
+                        </span>
+
+                        <strong>
+                            Waste
+                        </strong>
+
+                    </div>
+
+                    <span>
+                        Plastic
+                    </span>
+
+                    <strong>
+                        1.2 kg
+                    </strong>
+
+                    <span>
+                        3 days ago
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE SIDEBAR OVERLAY -->
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<script>
+
+const sidebar =
+    document.getElementById("sidebar");
+
+const sidebarOpen =
+    document.getElementById("sidebarOpen");
+
+const sidebarClose =
+    document.getElementById("sidebarClose");
+
+const sidebarOverlay =
+    document.getElementById("sidebarOverlay");
+
+
+sidebarOpen.addEventListener("click", function() {
+
+    sidebar.classList.add("open");
+
+    sidebarOverlay.classList.add("show");
+
+});
+
+
+sidebarClose.addEventListener("click", function() {
+
+    sidebar.classList.remove("open");
+
+    sidebarOverlay.classList.remove("show");
+
+});
+
+
+sidebarOverlay.addEventListener("click", function() {
+
+    sidebar.classList.remove("open");
+
+    sidebarOverlay.classList.remove("show");
+
+});
+
+</script>
+
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

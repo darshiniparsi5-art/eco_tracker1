@@ -1,0 +1,20 @@
+{
+  "name": "eco-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eco Tracker application with an Express and Supabase backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2"
+  },
+  "devDependencies": {
+    "supabase": "^3.8.0"
+  }
+}
