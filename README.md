@@ -38,4 +38,4 @@ The browser submits same-origin JSON requests, so session cookies are sent autom
 | Dashboard totals and activity list | `GET /api/dashboard`, `GET /api/history` |
 | Admin statistics, users, and records | `GET /api/admin/summary`, `/api/admin/users`, `/api/admin/records` |
 
-This setup uses Express's in-memory session store, which is suitable only for local development. Use a persistent session store and HTTPS before deploying to multiple server instances or production.
+This setup uses Express's in-memory session store, which is suitable only for local development. Use a persistent session store and HTTPS before deploying to multiple server instances or production. On Render, set `NODE_ENV=production`; the app trusts Render's single proxy hop so secure session cookies work over HTTPS.

@@ -33,6 +33,7 @@ const supabase = createClient(
     { auth: { persistSession: false, autoRefreshToken: false } }
 );
 const app = express();
+app.set("trust proxy", 1);
 const recordTables = {
     carbon: "carbon_records",
     electricity: "electricity_records",
